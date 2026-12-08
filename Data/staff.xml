@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Варіант 15: Кадри (Освіта). Головний вузол employee має різну кількість атрибутів. -->
+<staff>
+  <employee id="1" fullName="Коваленко Олена Іванівна" faculty="Факультет інформатики" department="Кафедра програмування">
+    <education level="базова" institution="Київський національний університет імені Тараса Шевченка" specialty="Прикладна математика" startDate="2008-09-01" endDate="2013-06-30" />
+  </employee>
+
+  <employee id="2" fullName="Шевчук Андрій Петрович" faculty="Факультет інформатики" department="Кафедра програмування" position="доцент">
+    <education level="базова" institution="Національний університет «Львівська політехніка»" specialty="Комп'ютерні науки" startDate="2001-09-01" endDate="2006-06-30" />
+    <education level="аспірантура" institution="Київський національний університет імені Тараса Шевченка" specialty="Програмні системи" startDate="2006-10-01" endDate="2009-09-30" diplomaNumber="ДК-014522" />
+  </employee>
+
+  <employee id="3" fullName="Мельник Ірина Василівна" faculty="Факультет математики" department="Кафедра алгебри" position="професор" degree="доктор фізико-математичних наук">
+    <education level="базова" institution="Харківський національний університет імені В. Н. Каразіна" specialty="Математика" startDate="1990-09-01" endDate="1995-06-30" />
+    <education level="аспірантура" institution="Харківський національний університет імені В. Н. Каразіна" specialty="Алгебра і теорія чисел" startDate="1995-10-01" endDate="1998-09-30" />
+    <education level="докторантура" institution="Інститут математики НАН України" specialty="Алгебра" startDate="2003-10-01" endDate="2006-09-30" diplomaNumber="ДД-007731" />
+    <education level="додаткова" institution="Київський національний університет імені Тараса Шевченка" specialty="Підвищення кваліфікації: цифрові технології в освіті" startDate="2015-02-01" endDate="2015-03-15" />
+  </employee>
+
+  <employee id="4" fullName="Бондаренко Максим Олексійович" faculty="Факультет математики" department="Кафедра алгебри" position="старший викладач" degree="кандидат фізико-математичних наук" email="bondarenko@univ.example">
+    <education level="базова" institution="Київський національний університет імені Тараса Шевченка" specialty="Математика" startDate="2004-09-01" endDate="2009-06-30" />
+    <education level="аспірантура" institution="Інститут математики НАН України" specialty="Алгебра" startDate="2009-10-01" endDate="2012-09-30" diplomaNumber="ДК-021188" />
+  </employee>
+
+  <employee id="5" fullName="Ткаченко Світлана Миколаївна" faculty="Факультет економіки" department="Кафедра фінансів" position="асистент" phone="+380441234567">
+    <education level="базова" institution="Київський національний економічний університет імені Вадима Гетьмана" specialty="Фінанси і кредит" startDate="2012-09-01" endDate="2017-06-30" />
+    <education level="додаткова" institution="Національний університет «Києво-Могилянська академія»" specialty="Аналіз даних у фінансах" startDate="2019-09-01" endDate="2020-06-30" />
+  </employee>
+
+  <employee id="6" fullName="Гриценко Олександр Сергійович" faculty="Факультет інформатики" department="Кафедра штучного інтелекту" position="професор" degree="доктор технічних наук" email="grytsenko@univ.example" phone="+380442223344">
+    <education level="базова" institution="Національний технічний університет України «КПІ імені Ігоря Сікорського»" specialty="Системний аналіз" startDate="1988-09-01" endDate="1993-06-30" />
+    <education level="аспірантура" institution="Національний технічний університет України «КПІ імені Ігоря Сікорського»" specialty="Системи керування" startDate="1993-10-01" endDate="1996-09-30" />
+    <education level="докторантура" institution="Інститут кібернетики імені В. М. Глушкова НАН України" specialty="Методи штучного інтелекту" startDate="2004-10-01" endDate="2007-09-30" diplomaNumber="ДД-003415" />
+  </employee>
+
+  <employee id="7" fullName="Лисенко Наталія Андріївна" faculty="Факультет економіки" department="Кафедра маркетингу" position="доцент" degree="кандидат економічних наук" email="lysenko@univ.example" phone="+380443334455" hireDate="2010-09-01">
+    <education level="базова" institution="Київський національний економічний університет імені Вадима Гетьмана" specialty="Маркетинг" startDate="2000-09-01" endDate="2005-06-30" />
+    <education level="аспірантура" institution="Київський національний університет імені Тараса Шевченка" specialty="Економіка підприємства" startDate="2005-10-01" endDate="2008-09-30" diplomaNumber="ДК-017204" />
+    <education level="додаткова" institution="Львівська бізнес-школа УКУ" specialty="Цифровий маркетинг" startDate="2018-09-01" endDate="2019-02-28" />
+  </employee>
+
+  <employee id="8" fullName="Павленко Дмитро Ігорович" faculty="Факультет математики" department="Кафедра алгебри" hireDate="2022-09-01">
+    <education level="базова" institution="Національний університет «Львівська політехніка»" specialty="Прикладна математика" startDate="2016-09-01" endDate="2020-06-30" />
+    <education level="аспірантура" institution="Київський національний університет імені Тараса Шевченка" specialty="Алгебра" startDate="2023-09-01" status="навчається" />
+  </employee>
+</staff>

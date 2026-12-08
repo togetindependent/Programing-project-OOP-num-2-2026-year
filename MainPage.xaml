@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:LABOOP2.Models"
+             x:Class="LABOOP2.MainPage"
+             Title="Кадри (Освіта): робота з XML">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+
+         
+            <Label Text="1. Вхідні файли" FontAttributes="Bold" FontSize="16" />
+            <HorizontalStackLayout Spacing="10">
+                <Button Text="Обрати XML..." Clicked="OnPickXmlClicked" />
+                <Label x:Name="XmlFileLabel" Text="файл не обрано" VerticalOptions="Center" />
+            </HorizontalStackLayout>
+            <HorizontalStackLayout Spacing="10">
+                <Button Text="Обрати XSL..." Clicked="OnPickXslClicked" />
+                <Label x:Name="XslFileLabel" Text="файл не обрано" VerticalOptions="Center" />
+            </HorizontalStackLayout>
+
+          
+            <Label Text="2.Наші Атрибути для пошуку (список береться з обраного файлу)"
+                   FontAttributes="Bold" FontSize="16" />
+            <CollectionView x:Name="AttributesView" HeightRequest="170" SelectionMode="None">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="models:AttributeOption">
+                        <HorizontalStackLayout>
+                            <CheckBox IsChecked="{Binding IsSelected}" />
+                            <Label Text="{Binding Key}" VerticalOptions="Center" />
+                        </HorizontalStackLayout>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+      
+            <Label Text="3. Ключові слова (через пробіл, мають знайтися всі)"
+                   FontAttributes="Bold" FontSize="16" />
+            <Entry x:Name="KeywordEntry" Placeholder="Наприклад: аспірантура Харківський" />
+
+            <Label Text="4. Спосіб аналізу документа" FontAttributes="Bold" FontSize="16" />
+            <Picker x:Name="StrategyPicker" Title="Оберіть спосіб" />
+
+          
+            <FlexLayout Wrap="Wrap" JustifyContent="Start">
+                <Button Text="Знайти" Clicked="OnSearchClicked" Margin="0,0,8,8" />
+                <Button Text="Clear" Clicked="OnClearClicked" Margin="0,0,8,8" />
+                <Button Text="HTML: весь файл" Clicked="OnTransformFileClicked" Margin="0,0,8,8" />
+                <Button Text="HTML: результати пошуку" Clicked="OnTransformResultsClicked" Margin="0,0,8,8" />
+                <Button Text="Вихід" Clicked="OnExitClicked" Margin="0,0,8,8" />
+            </FlexLayout>
+
+        
+            <Label x:Name="StatusLabel" />
+            <Editor x:Name="OutputEditor" IsReadOnly="True" HeightRequest="320"
+                    Placeholder="Тут з'являться результати пошуку" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
